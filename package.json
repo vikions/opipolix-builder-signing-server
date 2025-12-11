@@ -15,7 +15,7 @@
     ],
     "license": "MIT",
     "scripts": {
-        "build": "make build",
+        "build": "tsc --project tsconfig.json",
         "lint": "make lint",
         "start-dev": "ts-node src/server.ts",
         "start": "node dist/server.js",
